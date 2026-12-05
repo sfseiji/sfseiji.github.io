@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-12-05",
  "stats": {
-  "n_total": 316,
+  "n_total": 318,
   "n_first_author": 20,
   "n_student_led": 16,
   "total_citations": 27669,
@@ -9,6 +9,48 @@
   "scholar_fetched": "2026-11-21"
  },
  "papers": [
+  {
+   "bibcode": null,
+   "title": "A Chandra-selected, dust-reddened broad-line AGN at $z=5.919$ in COSMOS-Web",
+   "authors_short": "Cappelluti, N., Akins, H. B., Carl, N. F., et al.",
+   "first_author": "Cappelluti, N.",
+   "fujimoto_position": 7,
+   "n_authors": 14,
+   "journal": "arXiv:2612.02625",
+   "year": 2026,
+   "month": 12,
+   "ads_url": "https://ui.adsabs.harvard.edu/abs/arXiv:2612.02625",
+   "arxiv_url": "https://arxiv.org/abs/2612.02625",
+   "doi": null,
+   "citations": null,
+   "category": "coauthor",
+   "student_led": false,
+   "student_name": null,
+   "preprint": true,
+   "new": true,
+   "unverified": true
+  },
+  {
+   "bibcode": null,
+   "title": "VENUS: An Intrinsically Ultra-faint, Strongly Lensed Galaxy Candidate at z~15",
+   "authors_short": "Kokorev, V., Fujimoto, S., Nakane, M., et al.",
+   "first_author": "Kokorev, V.",
+   "fujimoto_position": 2,
+   "n_authors": 54,
+   "journal": "arXiv:2612.02562",
+   "year": 2026,
+   "month": 12,
+   "ads_url": "https://ui.adsabs.harvard.edu/abs/arXiv:2612.02562",
+   "arxiv_url": "https://arxiv.org/abs/2612.02562",
+   "doi": null,
+   "citations": null,
+   "category": "second_third",
+   "student_led": false,
+   "student_name": null,
+   "preprint": true,
+   "new": true,
+   "unverified": true
+  },
   {
    "bibcode": null,
    "title": "VENUS: A Census of Strong Lensing in a 60-Cluster JWST Survey",
